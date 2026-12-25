@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<script>(function(){var n=0;function say(t){if(n++)return;var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;background:#0d2140;color:#d8fbff;font:18px sans-serif;padding:16px;border-bottom:3px solid #58d6e8';d.textContent='The game stopped: '+t+' ';var b=document.createElement('button');b.textContent='TRY AGAIN';b.style.cssText='font:18px sans-serif;padding:10px 18px;display:block;margin-top:10px';b.onclick=function(){location.reload()};d.appendChild(b);document.body.appendChild(d)}addEventListener('error',function(e){if(e.message)say(e.message)});addEventListener('unhandledrejection',function(e){say(String(e.reason&&e.reason.message||e.reason))});document.addEventListener('webglcontextlost',function(){say('graphics were lost')},true)})();</script>
+<script>(function(){var n=0;function say(t){if(n++)return;var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;background:#0d2140;color:#d8fbff;font:18px sans-serif;padding:16px;border-bottom:3px solid #58d6e8';d.textContent='The game stopped: '+t+' ';var b=document.createElement('button');b.textContent='TRY AGAIN';b.style.cssText='font:18px sans-serif;padding:10px 18px;display:block;margin-top:10px';b.onclick=function(){location.reload()};d.appendChild(b);document.body.appendChild(d)}addEventListener('error',function(e){if(e.message)say(e.message)});addEventListener('unhandledrejection',function(e){say(String(e.reason&&e.reason.message||e.reason))});document.addEventListener('webglcontextlost',function(){say('graphics were lost')},true);var k=0,iv=setInterval(function(){var e=document.getElementById('status-notice'),s={};try{s=sessionStorage}catch(x){}if(e&&e.textContent.indexOf('WebGL2')>=0){clearInterval(iv);if(!s.again){s.again=1;setTimeout(function(){location.reload()},1500)}else{delete s.again;say('the browser has turned its graphics off. Close the browser completely, open it again and come back. Your farm is safe.')}}else if(++k>80){clearInterval(iv);delete s.again}},250)})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":387792,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":404692,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
