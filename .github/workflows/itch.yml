@@ -16,7 +16,7 @@ jobs:
   itch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Push to itch.io
         env:
           BUTLER_API_KEY: ${{ secrets.ITCH_API_KEY }}
